@@ -1,31 +1,15 @@
+<p align="center">
+  <a href="https://arxiv.org/abs/2611.33158"><img src="https://img.shields.io/badge/arXiv-2611.33158-b31b1b?logo=arxiv&amp;logoColor=white" alt="Paper on arXiv"></a>
+  <a href="https://omniact.github.io/"><img src="https://img.shields.io/badge/Project-Page-1f5fbf" alt="Project page"></a>
+  <a href="https://omniact.github.io/#real-world"><img src="https://img.shields.io/badge/Videos-Real%20world-d9480f" alt="Videos"></a>
+  <a href="https://huggingface.co/xiangfan00/omniact"><img src="https://img.shields.io/badge/Hugging%20Face-Model-ffd21e?logo=huggingface" alt="Model on Hugging Face"></a>
+  <a href="https://huggingface.co/datasets/xiangfan00/omniact-bench"><img src="https://img.shields.io/badge/Hugging%20Face-Dataset-ffd21e?logo=huggingface" alt="Dataset on Hugging Face"></a>
+  <a href="#citation"><img src="https://img.shields.io/badge/Cite-BibTeX-0a3235" alt="Citation"></a>
+</p>
+
 https://github.com/user-attachments/assets/4a3a0bbc-fcf5-479a-9e91-ae0160440762
 
-<p align="center">
-  Xiang Fan<sup>1*</sup> · Yuheng Wang<sup>1*</sup> · Jiayuan Yan<sup>1</sup> · Bohan Fang<sup>1</sup> · Wisdom Oluchi Ikezogwo<sup>1</sup> · Ainaz Eftekhar<sup>1</sup>
-  <br>
-  Max Argus<sup>3</sup> · Zhongzheng Ren<sup>1,2</sup> · Jiafei Duan<sup>4</sup> · Ranjay Krishna<sup>1</sup>
-  <br>
-  <sup>1</sup>University of Washington · <sup>2</sup>University of North Carolina at Chapel Hill
-  <br>
-  <sup>3</sup>Allen Institute for Artificial Intelligence · <sup>4</sup>National University of Singapore
-  <br>
-  <sup>*</sup>Equal contribution
-</p>
-
-<p align="center">
-  <a href="https://arxiv.org/abs/2611.33158"><b>Paper</b></a> &nbsp;·&nbsp;
-  <a href="https://omniact.github.io/"><b>Project page</b></a> &nbsp;·&nbsp;
-  <a href="https://omniact.github.io/#real-world"><b>Videos</b></a> &nbsp;·&nbsp;
-  <a href="#citation"><b>Citation</b></a>
-</p>
-
-<p align="center">
-  OmniAct <b>zero-shot controls unseen robots</b> on a variety of tasks with surprisingly good robustness. It takes advantage of <b>robot-specific features</b> to maximize its task success.
-</p>
-
-## Overview
-
-OmniAct is a cross-embodiment manipulation policy that conditions directly on each robot's kinematics in the scene. Each joint and fingertip of the robot becomes a node of a **scene-grounded kinematic graph**, placed in the 3D frame of every camera that observes it, and a flow-matching Transformer predicts a relative motion for every node. One network therefore controls arms with different numbers of joints and kinematic structures. To learn how a robot's body shapes its behavior, we procedurally generate **one million** robot embodiments, collect successful simulated trajectories for them, and train a single policy on the resulting data.
+OmniAct **zero-shot controls unseen robots** on a variety of tasks with surprisingly good robustness. It takes advantage of **robot-specific features** to maximize its task success.
 
 <p align="center">
   <img src="assets/overview.jpg" alt="Overview: generated 6-, 7- and 8-DoF embodiments and grippers, their successful simulated trajectories, the OmniAct policy, and its results in simulation and on real robots" width="100%">
@@ -41,11 +25,6 @@ OmniAct is a cross-embodiment manipulation policy that conditions directly on ea
 | **MolmoSpaces** (sim): a Franka Panda, seen by every baseline but not OmniAct | **69.1%** | 63.0%&nbsp;(MolmoBot) |
 | **Real OpenYAM**: arm and gripper zero-shot for OmniAct | **13/20** | 7/20&nbsp;(MolmoAct2) |
 | **Real Franka Panda**: arm zero-shot for OmniAct | 14/20 | 15/20&nbsp;(DreamZero) |
-
-## Changelog
-
-* 12/24/2026: [Dataset released.](#dataset)
-* 11/26/2026: Code and checkpoint released.
 
 ## Training
 
@@ -131,6 +110,11 @@ A real robot runs behind a server that speaks the simulator's Rollout protocol, 
    ```
 
 Each run is one episode, from the robot's start pose until `--max-steps`. `--command` picks the head that drives the arm: `joint` (the default), `pose` or `hybrid`. In the client's terminal, `p` pauses, `c` continues and `r` restarts the episode.
+
+## Changelog
+
+* 12/24/2026: [Dataset released.](#dataset)
+* 11/26/2026: Code and checkpoint released.
 
 ## Citation
 
