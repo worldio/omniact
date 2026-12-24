@@ -44,9 +44,25 @@ OmniAct is a cross-embodiment manipulation policy that conditions directly on ea
 | **Real OpenYAM**: arm and gripper zero-shot for OmniAct | **13/20** | 7/20&nbsp;(MolmoAct2) |
 | **Real Franka Panda**: arm zero-shot for OmniAct | 14/20 | 15/20&nbsp;(DreamZero) |
 
+## Changelog
+
+* 12/24/2026: [Dataset released.](#dataset)
+* 11/26/2026: Code and checkpoint released.
+
 ## Training
 
 The full pipeline, from generating data with [omniact-molmospaces](https://github.com/worldio/omniact-molmospaces) and preparing it with [wods](https://github.com/worldio/wods) to training and evaluating a policy, is in [docs/omniact_pipeline.md](docs/omniact_pipeline.md).
+
+## Dataset
+
+The OmniAct-Bench dataset at [xiangfan00/omniact-bench](https://huggingface.co/datasets/xiangfan00/omniact-bench) consists of 1M embodiments. To download and extract them:
+
+```bash
+uvx --from huggingface_hub hf download xiangfan00/omniact-bench --repo-type dataset --local-dir omniact-bench
+cd omniact-bench && for f in *.tar; do tar -xf "$f" && rm "$f"; done
+```
+
+This gives `trajectories/`, `library/` and `replay/`, the output of Stage 1 in [docs/omniact_pipeline.md](docs/omniact_pipeline.md), so set `DATA_ROOT` to this folder and start at Stage 2.
 
 ## Model Checkpoints
 
