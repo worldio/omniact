@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/banner.jpg" alt="OmniAct: One Policy, One Million Embodiments" width="100%">
-</p>
+https://github.com/user-attachments/assets/4a3a0bbc-fcf5-479a-9e91-ae0160440762
 
 <p align="center">
   Xiang Fan<sup>1*</sup> · Yuheng Wang<sup>1*</sup> · Jiayuan Yan<sup>1</sup> · Bohan Fang<sup>1</sup> · Wisdom Oluchi Ikezogwo<sup>1</sup> · Ainaz Eftekhar<sup>1</sup>
