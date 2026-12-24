@@ -1,4 +1,7 @@
 <p align="center">
+
+# OmniAct: One Policy, One Million Embodiments
+
   <a href="https://arxiv.org/abs/2611.33158"><img src="https://img.shields.io/badge/arXiv-2611.33158-b31b1b?logo=arxiv&amp;logoColor=white" alt="Paper on arXiv"></a>
   <a href="https://omniact.github.io/"><img src="https://img.shields.io/badge/Project-Page-1f5fbf" alt="Project page"></a>
   <a href="https://omniact.github.io/#real-world"><img src="https://img.shields.io/badge/Videos-Real%20world-d9480f" alt="Videos"></a>
@@ -9,12 +12,12 @@
 
 https://github.com/user-attachments/assets/4a3a0bbc-fcf5-479a-9e91-ae0160440762
 
+## Overview
+
 OmniAct **zero-shot controls unseen robots** on a variety of tasks with surprisingly good robustness. It takes advantage of **robot-specific features** to maximize its task success.
 
 <p align="center">
   <img src="assets/overview.jpg" alt="Overview: generated 6-, 7- and 8-DoF embodiments and grippers, their successful simulated trajectories, the OmniAct policy, and its results in simulation and on real robots" width="100%">
-  <br>
-  <sub>(1) Generate diverse embodiments procedurally. (2) Keep their successful simulated trajectories. (3) Train a single policy, OmniAct. (4, 5) Evaluate it zero-shot in simulation and on real robots.</sub>
 </p>
 
 ## Results
