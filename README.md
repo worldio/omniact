@@ -1,5 +1,5 @@
 # OmniAct: One Policy, One Million Embodiments
-<p align="center">
+<p>
   <a href="https://arxiv.org/abs/2611.33158"><img src="https://img.shields.io/badge/arXiv-2611.33158-b31b1b?logo=arxiv&amp;logoColor=white" alt="Paper on arXiv"></a>
   <a href="https://omniact.github.io/"><img src="https://img.shields.io/badge/Project-Page-1f5fbf" alt="Project page"></a>
   <a href="https://omniact.github.io/#real-world"><img src="https://img.shields.io/badge/Videos-Real%20world-d9480f" alt="Videos"></a>
